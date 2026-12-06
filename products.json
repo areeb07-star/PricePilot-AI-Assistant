@@ -1,0 +1,23 @@
+
+{
+  "laptop": {
+    "name": "Dell Inspiron 15",
+    "price": 55000,
+    "currency": "INR"
+  },
+  "phone": {
+    "name": "Samsung Galaxy S24",
+    "price": 65000,
+    "currency": "INR"
+  },
+  "headphones": {
+    "name": "Sony WH-1000XM5",
+    "price": 25000,
+    "currency": "INR"
+  },
+  "mouse": {
+    "name": "Logitech Wireless Mouse",
+    "price": 1200,
+    "currency": "INR"
+  }
+}
